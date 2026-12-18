@@ -1,0 +1,136 @@
+{
+ "regra": {
+  "parado": 16.051648865966463,
+  "viagem": 317.63309044604466,
+  "pedestre": 5.337894931501909,
+  "combustivel": 22.5235
+ },
+ "historico": [
+  {
+   "etapa": "partida",
+   "parado": 19.85558898238007,
+   "viagem": 323.8298460601319,
+   "pedestre": 4.9283852610364285,
+   "combustivel": 27.944333333333333,
+   "noite_parado": 0.8721973094170403,
+   "noite_bici": 0.6046511627906976
+  },
+  {
+   "etapa": "imitação",
+   "parado": 15.920317438352967,
+   "viagem": 317.66092639984834,
+   "pedestre": 5.4198709649262025,
+   "combustivel": 22.366,
+   "noite_parado": 0.7141255605381166,
+   "noite_bici": 1.0348837209302326
+  },
+  {
+   "etapa": "episódio 5",
+   "parado": 65.67851460286845,
+   "viagem": 375.2334967688873,
+   "pedestre": 7.979746521434102,
+   "combustivel": 184.20845833333334,
+   "noite_parado": 5.431460674157304,
+   "noite_bici": 34.9390243902439
+  },
+  {
+   "etapa": "episódio 10",
+   "parado": 25.522524927148034,
+   "viagem": 328.93272082742016,
+   "pedestre": 4.969194462023781,
+   "combustivel": 55.29275,
+   "noite_parado": 8.573198198198199,
+   "noite_bici": 117.72222222222223
+  },
+  {
+   "etapa": "episódio 15",
+   "parado": 26.202096433508434,
+   "viagem": 328.42577367062944,
+   "pedestre": 4.868952452148971,
+   "combustivel": 60.240624999999994,
+   "noite_parado": 1.75503355704698,
+   "noite_bici": 80.42105263157895
+  },
+  {
+   "etapa": "episódio 20",
+   "parado": 42.556417124067345,
+   "viagem": 344.8701562067341,
+   "pedestre": 4.81912881776943,
+   "combustivel": 107.27108333333334,
+   "noite_parado": 1.0874439461883407,
+   "noite_bici": 148.97222222222223
+  },
+  {
+   "etapa": "episódio 25",
+   "parado": 57.268658800321674,
+   "viagem": 358.09180976438574,
+   "pedestre": 5.000917467370344,
+   "combustivel": 166.488875,
+   "noite_parado": 0.814317673378076,
+   "noite_bici": 142.675
+  },
+  {
+   "etapa": "episódio 30",
+   "parado": 40.316414105642934,
+   "viagem": 341.42108670309085,
+   "pedestre": 4.986754651746402,
+   "combustivel": 113.54533333333333,
+   "noite_parado": 0.825503355704698,
+   "noite_bici": 94.275
+  },
+  {
+   "etapa": "episódio 35",
+   "parado": 26.64557370312321,
+   "viagem": 329.11858046670636,
+   "pedestre": 4.982804483385164,
+   "combustivel": 59.079791666666665,
+   "noite_parado": 0.8445190156599552,
+   "noite_bici": 131.2608695652174
+  },
+  {
+   "etapa": "episódio 40",
+   "parado": 27.462154425852702,
+   "viagem": 329.6210055782533,
+   "pedestre": 4.87650595968595,
+   "combustivel": 54.709291666666665,
+   "noite_parado": 0.825503355704698,
+   "noite_bici": 103.075
+  },
+  {
+   "etapa": "episódio 45",
+   "parado": 35.06495631511584,
+   "viagem": 339.04346866302023,
+   "pedestre": 4.991331695949845,
+   "combustivel": 87.74291666666667,
+   "noite_parado": 0.680089485458613,
+   "noite_bici": 65.67391304347827
+  },
+  {
+   "etapa": "episódio 50",
+   "parado": 27.351431865443452,
+   "viagem": 329.42861198703304,
+   "pedestre": 4.953156609487195,
+   "combustivel": 70.05137500000001,
+   "noite_parado": 0.7584269662921348,
+   "noite_bici": 69.93478260869566
+  },
+  {
+   "etapa": "episódio 55",
+   "parado": 39.76696735344598,
+   "viagem": 342.99925245185506,
+   "pedestre": 4.935797206629898,
+   "combustivel": 104.52695833333334,
+   "noite_parado": 0.9731543624161074,
+   "noite_bici": 72.34
+  },
+  {
+   "etapa": "episódio 60",
+   "parado": 36.51250220350257,
+   "viagem": 339.3037529713008,
+   "pedestre": 4.968853729143053,
+   "combustivel": 97.24887499999998,
+   "noite_parado": 0.8139013452914798,
+   "noite_bici": 89.52
+  }
+ ]
+}

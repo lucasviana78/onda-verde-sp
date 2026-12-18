@@ -1,0 +1,224 @@
+{
+ "video": "Intersection_Pie-IX-Sherbrooke.webm",
+ "quadros": 11,
+ "a_cada_s": 6.0,
+ "conf": 0.35,
+ "total_nosso": {
+  "carro": 2,
+  "onibus": 0,
+  "bici": 0,
+  "pedestre": 0
+ },
+ "total_coco": {
+  "carro": 47,
+  "onibus": 3,
+  "bici": 1,
+  "pedestre": 18
+ },
+ "erro_medio_por_quadro_contra_coco": {
+  "carro": 4.09,
+  "onibus": 0.27,
+  "bici": 0.09,
+  "pedestre": 1.64
+ },
+ "por_quadro": [
+  {
+   "t": 0.0,
+   "nosso": {
+    "carro": 0,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 0
+   },
+   "coco": {
+    "carro": 5,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 0
+   }
+  },
+  {
+   "t": 6.0,
+   "nosso": {
+    "carro": 0,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 0
+   },
+   "coco": {
+    "carro": 3,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 2
+   }
+  },
+  {
+   "t": 12.0,
+   "nosso": {
+    "carro": 0,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 0
+   },
+   "coco": {
+    "carro": 5,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 0
+   }
+  },
+  {
+   "t": 18.0,
+   "nosso": {
+    "carro": 0,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 0
+   },
+   "coco": {
+    "carro": 4,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 0
+   }
+  },
+  {
+   "t": 24.0,
+   "nosso": {
+    "carro": 0,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 0
+   },
+   "coco": {
+    "carro": 4,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 0
+   }
+  },
+  {
+   "t": 30.0,
+   "nosso": {
+    "carro": 0,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 0
+   },
+   "coco": {
+    "carro": 3,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 0
+   }
+  },
+  {
+   "t": 36.0,
+   "nosso": {
+    "carro": 0,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 0
+   },
+   "coco": {
+    "carro": 7,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 4
+   }
+  },
+  {
+   "t": 42.0,
+   "nosso": {
+    "carro": 0,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 0
+   },
+   "coco": {
+    "carro": 9,
+    "onibus": 1,
+    "bici": 0,
+    "pedestre": 3
+   }
+  },
+  {
+   "t": 48.0,
+   "nosso": {
+    "carro": 1,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 0
+   },
+   "coco": {
+    "carro": 1,
+    "onibus": 1,
+    "bici": 1,
+    "pedestre": 4
+   }
+  },
+  {
+   "t": 54.0,
+   "nosso": {
+    "carro": 0,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 0
+   },
+   "coco": {
+    "carro": 2,
+    "onibus": 1,
+    "bici": 0,
+    "pedestre": 4
+   }
+  },
+  {
+   "t": 60.0,
+   "nosso": {
+    "carro": 1,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 0
+   },
+   "coco": {
+    "carro": 4,
+    "onibus": 0,
+    "bici": 0,
+    "pedestre": 1
+   }
+  }
+ ],
+ "gabarito": {
+  "quadros": 11,
+  "total": {
+   "carro": 64,
+   "onibus": 9,
+   "bici": 5,
+   "pedestre": 73
+  },
+  "total_nosso": {
+   "carro": 2,
+   "onibus": 0,
+   "bici": 0,
+   "pedestre": 0
+  },
+  "total_coco": {
+   "carro": 47,
+   "onibus": 3,
+   "bici": 1,
+   "pedestre": 18
+  },
+  "erro_nosso": {
+   "carro": 5.64,
+   "onibus": 0.82,
+   "bici": 0.45,
+   "pedestre": 6.64
+  },
+  "erro_coco": {
+   "carro": 1.91,
+   "onibus": 0.55,
+   "bici": 0.36,
+   "pedestre": 5.0
+  }
+ }
+}

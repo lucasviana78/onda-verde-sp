@@ -1,0 +1,587 @@
+{
+ "note": "Média de 5 sementes que nenhum treino viu, mesma demanda em todos. Pico: 17h às 20h. Livre: 1 hora às 03h. Percentuais em relação ao fixo genético. A câmera simulada usa o recall medido do YOLO (carros 88%, pedestres 75%). Com a câmera enxergando como em imagens reais (carros 57%, pedestres 55%), o tempo parado do agente no pico fica em 25,0 s (−48%). Combustível conta só o motor em marcha lenta, a 0,6 L/h.",
+ "resumo": "Agente que aprendeu sozinho contra o tempo fixo otimizado pelo algoritmo genético. Média de 5 sementes que nenhum treino viu, mesma demanda nos dois.",
+ "proposta": "agente",
+ "kpis": [
+  {
+   "id": "parado",
+   "titulo": "Tempo parado por viagem",
+   "de": "47,7 s",
+   "para": "22,8 s",
+   "delta": "−52%",
+   "contexto": "Pico, das 17h às 20h"
+  },
+  {
+   "id": "horas",
+   "titulo": "Horas de carro a menos por pico",
+   "de": "352 s",
+   "para": "319 s",
+   "delta": "207 h",
+   "contexto": "Viagem média −9%, em 22.455 viagens"
+  },
+  {
+   "id": "pedestre",
+   "titulo": "Espera do pedestre",
+   "de": "16,2 s",
+   "para": "4,5 s",
+   "delta": "−72%",
+   "contexto": "Na faixa, até abrir para ele"
+  },
+  {
+   "id": "co2",
+   "titulo": "CO₂ com motor parado",
+   "de": "422 kg",
+   "para": "200 kg",
+   "delta": "−53%",
+   "contexto": "183,6 → 87,2 L de combustível"
+  },
+  {
+   "id": "ambulancia",
+   "titulo": "Ambulância da Paulista à Sé",
+   "de": "433 s",
+   "para": "300 s",
+   "delta": "−31%",
+   "contexto": "Parada em sinal: 106,4 → 2,7 s"
+  },
+  {
+   "id": "madrugada",
+   "titulo": "Parado de madrugada",
+   "de": "36,4 s",
+   "para": "1,0 s",
+   "delta": "−97%",
+   "contexto": "Às 03h, com a rua vazia"
+  }
+ ],
+ "cenarios": [
+  {
+   "id": "pico",
+   "nome": "Pico · 17h às 20h",
+   "colunas": [
+    {
+     "id": "calibrado",
+     "nome": "Fixo calibrado",
+     "base": false
+    },
+    {
+     "id": "genetico",
+     "nome": "Fixo genético",
+     "base": true
+    },
+    {
+     "id": "regra",
+     "nome": "Regra",
+     "base": false
+    },
+    {
+     "id": "agente",
+     "nome": "Agente",
+     "base": false
+    }
+   ],
+   "linhas": [
+    {
+     "nome": "Viagem de carro",
+     "valores": [
+      {
+       "v": "462 s",
+       "d": "+31%"
+      },
+      {
+       "v": "352 s",
+       "d": null
+      },
+      {
+       "v": "317 s",
+       "d": "−10%"
+      },
+      {
+       "v": "319 s",
+       "d": "−9%"
+      }
+     ]
+    },
+    {
+     "nome": "Parado por viagem",
+     "valores": [
+      {
+       "v": "146,3 s",
+       "d": "+206%"
+      },
+      {
+       "v": "47,7 s",
+       "d": null
+      },
+      {
+       "v": "21,8 s",
+       "d": "−54%"
+      },
+      {
+       "v": "22,8 s",
+       "d": "−52%"
+      }
+     ]
+    },
+    {
+     "nome": "Paradas por viagem",
+     "valores": [
+      {
+       "v": "8,4",
+       "d": "+37%"
+      },
+      {
+       "v": "6,2",
+       "d": null
+      },
+      {
+       "v": "4,5",
+       "d": "−27%"
+      },
+      {
+       "v": "4,5",
+       "d": "−26%"
+      }
+     ]
+    },
+    {
+     "nome": "Espera do pedestre",
+     "valores": [
+      {
+       "v": "20,0 s",
+       "d": "+24%"
+      },
+      {
+       "v": "16,2 s",
+       "d": null
+      },
+      {
+       "v": "4,9 s",
+       "d": "−70%"
+      },
+      {
+       "v": "4,5 s",
+       "d": "−72%"
+      }
+     ]
+    },
+    {
+     "nome": "Bicicleta parada",
+     "valores": [
+      {
+       "v": "60 s",
+       "d": "+14%"
+      },
+      {
+       "v": "53 s",
+       "d": null
+      },
+      {
+       "v": "25 s",
+       "d": "−53%"
+      },
+      {
+       "v": "22 s",
+       "d": "−58%"
+      }
+     ]
+    },
+    {
+     "nome": "Verde vazio",
+     "valores": [
+      {
+       "v": "20,7%",
+       "d": "−2%"
+      },
+      {
+       "v": "21,2%",
+       "d": null
+      },
+      {
+       "v": "2,3%",
+       "d": "−89%"
+      },
+      {
+       "v": "1,6%",
+       "d": "−93%"
+      }
+     ]
+    },
+    {
+     "nome": "Combustível parado",
+     "valores": [
+      {
+       "v": "608,1 L",
+       "d": "+231%"
+      },
+      {
+       "v": "183,6 L",
+       "d": null
+      },
+      {
+       "v": "83,5 L",
+       "d": "−55%"
+      },
+      {
+       "v": "87,2 L",
+       "d": "−53%"
+      }
+     ]
+    },
+    {
+     "nome": "Desistiram no travamento",
+     "valores": [
+      {
+       "v": "155",
+       "d": null
+      },
+      {
+       "v": "0",
+       "d": null
+      },
+      {
+       "v": "0",
+       "d": null
+      },
+      {
+       "v": "0",
+       "d": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "livre",
+   "nome": "Madrugada · 03h",
+   "colunas": [
+    {
+     "id": "calibrado",
+     "nome": "Fixo calibrado",
+     "base": false
+    },
+    {
+     "id": "genetico",
+     "nome": "Fixo genético",
+     "base": true
+    },
+    {
+     "id": "regra",
+     "nome": "Regra",
+     "base": false
+    },
+    {
+     "id": "agente",
+     "nome": "Agente",
+     "base": false
+    }
+   ],
+   "linhas": [
+    {
+     "nome": "Viagem de carro",
+     "valores": [
+      {
+       "v": "321 s",
+       "d": "+2%"
+      },
+      {
+       "v": "315 s",
+       "d": null
+      },
+      {
+       "v": "266 s",
+       "d": "−16%"
+      },
+      {
+       "v": "269 s",
+       "d": "−15%"
+      }
+     ]
+    },
+    {
+     "nome": "Parado por viagem",
+     "valores": [
+      {
+       "v": "45,1 s",
+       "d": "+24%"
+      },
+      {
+       "v": "36,4 s",
+       "d": null
+      },
+      {
+       "v": "1,1 s",
+       "d": "−97%"
+      },
+      {
+       "v": "1,0 s",
+       "d": "−97%"
+      }
+     ]
+    },
+    {
+     "nome": "Paradas por viagem",
+     "valores": [
+      {
+       "v": "2,4",
+       "d": "−11%"
+      },
+      {
+       "v": "2,7",
+       "d": null
+      },
+      {
+       "v": "0,3",
+       "d": "−89%"
+      },
+      {
+       "v": "0,3",
+       "d": "−89%"
+      }
+     ]
+    },
+    {
+     "nome": "Espera do pedestre",
+     "valores": [
+      {
+       "v": "20,2 s",
+       "d": "+25%"
+      },
+      {
+       "v": "16,1 s",
+       "d": null
+      },
+      {
+       "v": "2,4 s",
+       "d": "−85%"
+      },
+      {
+       "v": "2,5 s",
+       "d": "−85%"
+      }
+     ]
+    },
+    {
+     "nome": "Bicicleta parada",
+     "valores": [
+      {
+       "v": "58 s",
+       "d": "+21%"
+      },
+      {
+       "v": "48 s",
+       "d": null
+      },
+      {
+       "v": "2 s",
+       "d": "−97%"
+      },
+      {
+       "v": "1 s",
+       "d": "−98%"
+      }
+     ]
+    },
+    {
+     "nome": "Verde vazio",
+     "valores": [
+      {
+       "v": "3,9%",
+       "d": "−55%"
+      },
+      {
+       "v": "8,6%",
+       "d": null
+      },
+      {
+       "v": "0,1%",
+       "d": "−99%"
+      },
+      {
+       "v": "0,1%",
+       "d": "−99%"
+      }
+     ]
+    },
+    {
+     "nome": "Combustível parado",
+     "valores": [
+      {
+       "v": "3,5 L",
+       "d": "+24%"
+      },
+      {
+       "v": "2,8 L",
+       "d": null
+      },
+      {
+       "v": "0,1 L",
+       "d": "−97%"
+      },
+      {
+       "v": "0,1 L",
+       "d": "−97%"
+      }
+     ]
+    },
+    {
+     "nome": "Desistiram no travamento",
+     "valores": [
+      {
+       "v": "0",
+       "d": null
+      },
+      {
+       "v": "0",
+       "d": null
+      },
+      {
+       "v": "0",
+       "d": null
+      },
+      {
+       "v": "0",
+       "d": null
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Pico: Fixo calibrado",
+   "Pico: Fixo genético",
+   "Pico: Regra",
+   "Pico: Agente",
+   "Livre: Fixo calibrado",
+   "Livre: Fixo genético",
+   "Livre: Regra",
+   "Livre: Agente"
+  ],
+  "rows": [
+   [
+    "Viagem de carro",
+    "462 s (+31%)",
+    "352 s",
+    "317 s (−10%)",
+    "319 s (−9%)",
+    "321 s (+2%)",
+    "315 s",
+    "266 s (−16%)",
+    "269 s (−15%)"
+   ],
+   [
+    "Parado por viagem",
+    "146,3 s (+206%)",
+    "47,7 s",
+    "21,8 s (−54%)",
+    "22,8 s (−52%)",
+    "45,1 s (+24%)",
+    "36,4 s",
+    "1,1 s (−97%)",
+    "1,0 s (−97%)"
+   ],
+   [
+    "Paradas por viagem",
+    "8,4 (+37%)",
+    "6,2",
+    "4,5 (−27%)",
+    "4,5 (−26%)",
+    "2,4 (−11%)",
+    "2,7",
+    "0,3 (−89%)",
+    "0,3 (−89%)"
+   ],
+   [
+    "Espera do pedestre",
+    "20,0 s (+24%)",
+    "16,2 s",
+    "4,9 s (−70%)",
+    "4,5 s (−72%)",
+    "20,2 s (+25%)",
+    "16,1 s",
+    "2,4 s (−85%)",
+    "2,5 s (−85%)"
+   ],
+   [
+    "Bicicleta parada",
+    "60 s (+14%)",
+    "53 s",
+    "25 s (−53%)",
+    "22 s (−58%)",
+    "58 s (+21%)",
+    "48 s",
+    "2 s (−97%)",
+    "1 s (−98%)"
+   ],
+   [
+    "Verde vazio",
+    "20,7% (−2%)",
+    "21,2%",
+    "2,3% (−89%)",
+    "1,6% (−93%)",
+    "3,9% (−55%)",
+    "8,6%",
+    "0,1% (−99%)",
+    "0,1% (−99%)"
+   ],
+   [
+    "Combustível parado",
+    "608,1 L (+231%)",
+    "183,6 L",
+    "83,5 L (−55%)",
+    "87,2 L (−53%)",
+    "3,5 L (+24%)",
+    "2,8 L",
+    "0,1 L (−97%)",
+    "0,1 L (−97%)"
+   ],
+   [
+    "Desistiram no travamento",
+    "155 (+77400%)",
+    "0",
+    "0 (−100%)",
+    "0 (+100%)",
+    "0 (—)",
+    "0",
+    "0 (—)",
+    "0 (—)"
+   ]
+  ]
+ },
+ "models": [
+  {
+   "kind": "Visão",
+   "name": "YOLO: mAP50 0,89",
+   "text": "Treinado com a cidade 3D e imagens reais. Na cidade, recall de 88% em carros e 75% em pedestres. Em imagens reais do COCO, mAP50 de 0,64. Em vídeo real de um cruzamento, com contagem à mão de 64 carros e 73 pedestres, achou 59 carros e 29 pedestres; o modelo pré-treinado achou 47 e 18, e o nosso treinado só com a cidade 3D achou 2 e 0. Pedestres ainda são o ponto fraco."
+  },
+  {
+   "kind": "Reforço",
+   "name": "Agente PPO: 22,8 s parado",
+   "text": "Um só modelo para os 197 semáforos, decidindo a cada 1 s. Aprendeu do zero, só com as contagens da câmera e a recompensa de menos gente parada: não viu a regra de pressão. No pico, fica −52% em relação ao tempo fixo otimizado (47,7 s); a regra de pressão, escrita por nós, chega a 21,8 s. O modelo usado é o de 44 min de treino, o melhor na validação."
+  },
+  {
+   "kind": "Previsão",
+   "name": "LSTM: erro de 2,5 veículos",
+   "text": "Erro médio a cada 5 minutos por eixo em 2 dias não vistos. Repetir os últimos 5 minutos erra 3,1; regressão linear erra 2,6."
+  },
+  {
+   "kind": "Situação",
+   "name": "Ambulância: 433 → 300 s",
+   "text": "Da Paulista à Sé, com o agente abrindo o caminho. Tempo parado em sinal cai de 106,4 s para 2,7 s. Mede só o sinal: ela não fura vermelho em nenhum lado."
+  },
+  {
+   "kind": "Situação",
+   "name": "Ônibus: 634 → 584 s",
+   "text": "Viagem atravessando o centro, incluindo paradas nos pontos. O agente não dá peso extra ao ônibus: o ganho vem do trânsito mais fluido."
+  },
+  {
+   "kind": "Situação",
+   "name": "Chuva: 76,3 → 38,1 s parado",
+   "text": "Com carros mais lentos e câmera enxergando pior. O comparativo é do pico, em uma hora medida."
+  }
+ ],
+ "deteccao": {
+  "detCar": 0.876,
+  "detPed": 0.748
+ }
+}

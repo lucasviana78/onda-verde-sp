@@ -1,0 +1,44 @@
+197 semáforos, 17 entradas, cuda
+regra de pressão (validação): {'parado': 16.95356169080403, 'viagem': 309.6973539826305, 'pedestre': 5.054332065410277, 'combustivel': 23.878458333333334}
+ponto de partida: {'parado': 18.539239131422754, 'viagem': 312.054319708414, 'pedestre': 5.193524465423406, 'combustivel': 26.435250000000003}
+episódio 1/40 · recompensa -13951 · exploração 0.06 · 13s
+episódio 2/40 · recompensa -9082 · exploração 0.06 · 35s
+episódio 3/40 · recompensa -10166 · exploração 0.06 · 72s
+episódio 4/40 · recompensa -11377 · exploração 0.05 · 113s
+episódio 5/40 · recompensa -16727 · exploração 0.05 · 155s · novo melhor · validação parado 17.7s, viagem 311s
+episódio 6/40 · recompensa -16898 · exploração 0.05 · 210s
+episódio 7/40 · recompensa -7898 · exploração 0.05 · 250s
+episódio 8/40 · recompensa -15445 · exploração 0.04 · 292s
+episódio 9/40 · recompensa -16856 · exploração 0.04 · 334s
+episódio 10/40 · recompensa -13905 · exploração 0.04 · 377s · validação parado 18.0s, viagem 312s
+episódio 11/40 · recompensa -13200 · exploração 0.04 · 431s
+episódio 12/40 · recompensa -9790 · exploração 0.04 · 472s
+episódio 13/40 · recompensa -13323 · exploração 0.03 · 514s
+episódio 14/40 · recompensa -12773 · exploração 0.03 · 555s
+episódio 15/40 · recompensa -7605 · exploração 0.03 · 596s · validação parado 19.1s, viagem 313s
+episódio 16/40 · recompensa -18404 · exploração 0.03 · 651s
+episódio 17/40 · recompensa -15550 · exploração 0.03 · 693s
+episódio 18/40 · recompensa -16332 · exploração 0.02 · 736s
+episódio 19/40 · recompensa -7498 · exploração 0.02 · 776s
+episódio 20/40 · recompensa -8104 · exploração 0.02 · 817s · validação parado 18.3s, viagem 312s
+episódio 21/40 · recompensa -13012 · exploração 0.02 · 872s
+episódio 22/40 · recompensa -8447 · exploração 0.01 · 912s
+episódio 23/40 · recompensa -15379 · exploração 0.01 · 954s
+episódio 24/40 · recompensa -17290 · exploração 0.01 · 997s
+episódio 25/40 · recompensa -9844 · exploração 0.01 · 1037s · validação parado 19.6s, viagem 313s
+episódio 26/40 · recompensa -11957 · exploração 0.01 · 1092s
+episódio 27/40 · recompensa -15453 · exploração 0.01 · 1135s
+episódio 28/40 · recompensa -12195 · exploração 0.01 · 1176s
+episódio 29/40 · recompensa -12473 · exploração 0.01 · 1218s
+episódio 30/40 · recompensa -17529 · exploração 0.01 · 1261s · validação parado 19.6s, viagem 314s
+episódio 31/40 · recompensa -10232 · exploração 0.01 · 1314s
+episódio 32/40 · recompensa -13980 · exploração 0.01 · 1356s
+episódio 33/40 · recompensa -7565 · exploração 0.01 · 1397s
+episódio 34/40 · recompensa -14887 · exploração 0.01 · 1439s
+episódio 35/40 · recompensa -15514 · exploração 0.01 · 1482s · validação parado 19.8s, viagem 314s
+episódio 36/40 · recompensa -11748 · exploração 0.01 · 1536s
+episódio 37/40 · recompensa -10826 · exploração 0.01 · 1577s
+episódio 38/40 · recompensa -6981 · exploração 0.01 · 1619s
+episódio 39/40 · recompensa -7719 · exploração 0.01 · 1659s
+episódio 40/40 · recompensa -9930 · exploração 0.01 · 1701s · validação parado 19.1s, viagem 313s
+fim

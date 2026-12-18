@@ -1,0 +1,112 @@
+{
+ "map50": 0.889,
+ "map50_95": 0.76,
+ "por_classe": {
+  "carro": {
+   "precisao": 0.939,
+   "recall": 0.876,
+   "map50": 0.947
+  },
+  "onibus": {
+   "precisao": 0.939,
+   "recall": 0.943,
+   "map50": 0.971
+  },
+  "bici": {
+   "precisao": 0.896,
+   "recall": 0.837,
+   "map50": 0.833
+  },
+  "pedestre": {
+   "precisao": 0.911,
+   "recall": 0.748,
+   "map50": 0.806
+  }
+ },
+ "real_coco": {
+  "map50": 0.637,
+  "map50_95": 0.43,
+  "por_classe": {
+   "carro": {
+    "precisao": 0.743,
+    "recall": 0.569,
+    "map50": 0.641
+   },
+   "onibus": {
+    "precisao": 0.808,
+    "recall": 0.696,
+    "map50": 0.779
+   },
+   "bici": {
+    "precisao": 0.786,
+    "recall": 0.424,
+    "map50": 0.484
+   },
+   "pedestre": {
+    "precisao": 0.765,
+    "recall": 0.551,
+    "map50": 0.646
+   }
+  }
+ },
+ "modelo_so_cidade": {
+  "cidade": {
+   "map50": 0.906,
+   "map50_95": 0.805,
+   "por_classe": {
+    "carro": {
+     "precisao": 0.964,
+     "recall": 0.889,
+     "map50": 0.96
+    },
+    "onibus": {
+     "precisao": 0.947,
+     "recall": 0.94,
+     "map50": 0.978
+    },
+    "bici": {
+     "precisao": 0.952,
+     "recall": 0.817,
+     "map50": 0.849
+    },
+    "pedestre": {
+     "precisao": 0.962,
+     "recall": 0.761,
+     "map50": 0.835
+    }
+   }
+  },
+  "coco": {
+   "map50": 0.0,
+   "map50_95": 0.0,
+   "por_classe": {
+    "carro": {
+     "precisao": 0.01,
+     "recall": 0.004,
+     "map50": 0.0
+    },
+    "onibus": {
+     "precisao": 0.0,
+     "recall": 0.0,
+     "map50": 0.0
+    },
+    "bici": {
+     "precisao": 0.0,
+     "recall": 0.0,
+     "map50": 0.0
+    },
+    "pedestre": {
+     "precisao": 0.0,
+     "recall": 0.0,
+     "map50": 0.0
+    }
+   }
+  }
+ },
+ "imagem_real": {
+  "arquivo": "bus.jpg, exemplo do próprio Ultralytics",
+  "nosso_modelo": 5,
+  "pre_treinado_coco": 4,
+  "objetos_visiveis_aprox": 5
+ }
+}

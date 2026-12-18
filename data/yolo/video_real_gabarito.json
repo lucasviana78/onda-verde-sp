@@ -1,0 +1,13 @@
+{
+ "0": {"carro": 6, "onibus": 1, "bici": 0, "pedestre": 9},
+ "1": {"carro": 7, "onibus": 0, "bici": 1, "pedestre": 6},
+ "2": {"carro": 7, "onibus": 1, "bici": 0, "pedestre": 9},
+ "3": {"carro": 7, "onibus": 1, "bici": 0, "pedestre": 9},
+ "4": {"carro": 5, "onibus": 1, "bici": 0, "pedestre": 7},
+ "5": {"carro": 4, "onibus": 1, "bici": 1, "pedestre": 7},
+ "6": {"carro": 5, "onibus": 1, "bici": 1, "pedestre": 5},
+ "7": {"carro": 11, "onibus": 1, "bici": 1, "pedestre": 3},
+ "8": {"carro": 1, "onibus": 1, "bici": 1, "pedestre": 4},
+ "9": {"carro": 4, "onibus": 1, "bici": 0, "pedestre": 6},
+ "10": {"carro": 7, "onibus": 0, "bici": 0, "pedestre": 8}
+}

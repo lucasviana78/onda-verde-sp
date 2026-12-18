@@ -1,0 +1,34 @@
+197 semáforos, 17 entradas, cuda
+regra de pressão (validação): {'parado': 16.95356169080403, 'viagem': 309.6973539826305, 'pedestre': 5.054332065410277, 'combustivel': 23.878458333333334}
+ponto de partida: {'parado': 17.66002796374798, 'viagem': 310.7820548173862, 'pedestre': 5.18966708457891, 'combustivel': 25.159958333333332, 'noite_parado': 1.4663677130044843, 'noite_bici': 78.95238095238095}
+episódio 1/30 · recompensa -230 · exploração 0.06 · 10s
+episódio 2/30 · recompensa -9232 · exploração 0.06 · 31s
+episódio 3/30 · recompensa -15383 · exploração 0.05 · 66s
+episódio 4/30 · recompensa -10316 · exploração 0.05 · 107s
+episódio 5/30 · recompensa -275 · exploração 0.05 · 144s · novo melhor · validação parado 19.0s, viagem 312s, noite 1.2s, bici noite 1s
+episódio 6/30 · recompensa -221 · exploração 0.05 · 196s
+episódio 7/30 · recompensa -10954 · exploração 0.04 · 237s
+episódio 8/30 · recompensa -225 · exploração 0.04 · 274s
+episódio 9/30 · recompensa -184 · exploração 0.04 · 311s
+episódio 10/30 · recompensa -7580 · exploração 0.03 · 351s · validação parado 18.6s, viagem 312s, noite 1.3s, bici noite 3s
+episódio 11/30 · recompensa -10809 · exploração 0.03 · 407s
+episódio 12/30 · recompensa -4717 · exploração 0.03 · 446s
+episódio 13/30 · recompensa -5953 · exploração 0.03 · 486s
+episódio 14/30 · recompensa -194 · exploração 0.02 · 523s
+episódio 15/30 · recompensa -11847 · exploração 0.02 · 564s · novo melhor · validação parado 18.1s, viagem 312s, noite 1.3s, bici noite 1s
+episódio 16/30 · recompensa -240 · exploração 0.02 · 617s
+episódio 17/30 · recompensa -173 · exploração 0.01 · 654s
+episódio 18/30 · recompensa -160 · exploração 0.01 · 691s
+episódio 19/30 · recompensa -5109 · exploração 0.01 · 730s
+episódio 20/30 · recompensa -3861 · exploração 0.01 · 769s · validação parado 21.1s, viagem 314s, noite 1.3s, bici noite 2s
+episódio 21/30 · recompensa -7336 · exploração 0.01 · 825s
+episódio 22/30 · recompensa -6311 · exploração 0.01 · 865s
+episódio 23/30 · recompensa -8464 · exploração 0.01 · 905s
+episódio 24/30 · recompensa -240 · exploração 0.01 · 943s
+episódio 25/30 · recompensa -171 · exploração 0.01 · 980s · validação parado 18.5s, viagem 312s, noite 1.3s, bici noite 1s
+episódio 26/30 · recompensa -7366 · exploração 0.01 · 1036s
+episódio 27/30 · recompensa -222 · exploração 0.01 · 1073s
+episódio 28/30 · recompensa -5334 · exploração 0.01 · 1112s
+episódio 29/30 · recompensa -4203 · exploração 0.01 · 1151s
+episódio 30/30 · recompensa -7071 · exploração 0.01 · 1192s · validação parado 19.5s, viagem 313s, noite 1.5s, bici noite 1s
+fim

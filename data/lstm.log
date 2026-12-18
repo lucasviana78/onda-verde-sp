@@ -1,0 +1,18 @@
+1386880 amostras de treino, 277376 de teste (2 dias nunca vistos)
+tools/train_lstm.py:80: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  total += float(perda) * len(idx)
+[W1104 00:01:14.000000000 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2663383040 bytes (free: 0, total: 8585084928).
+época 1: treino 0.00985, validação 0.00385
+época 2: treino 0.00484, validação 0.00379
+época 3: treino 0.00481, validação 0.00376
+época 4: treino 0.00481, validação 0.00375
+época 5: treino 0.00480, validação 0.00375
+época 6: treino 0.00479, validação 0.00377
+época 7: treino 0.00480, validação 0.00378
+época 8: treino 0.00479, validação 0.00375
+época 9: treino 0.00479, validação 0.00378
+época 10: treino 0.00480, validação 0.00374
+época 11: treino 0.00479, validação 0.00375
+época 12: treino 0.00478, validação 0.00382
+{"lstm": {"mae": 2.55, "rmse": 3.8}, "igual_ultimos_5min": {"mae": 3.13, "rmse": 4.74}, "regressao_linear": {"mae": 2.58, "rmse": 3.86}, "fluxo_medio_5min": 10.97, "dias_teste": 2, "dias_treino": 10}

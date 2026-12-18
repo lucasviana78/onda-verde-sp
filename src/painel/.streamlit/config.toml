@@ -1,0 +1,7 @@
+# Mesmas cores da página: fundo quase preto e o verde da marca como destaque.
+[theme]
+base = "dark"
+primaryColor = "#3ee07a"
+backgroundColor = "#0b0d0e"
+secondaryBackgroundColor = "#15191b"
+textColor = "#e4e7e8"

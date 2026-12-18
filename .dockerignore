@@ -1,0 +1,15 @@
+*
+!src
+src/*
+!src/sim.js
+!src/frontend
+src/frontend/node_modules
+src/frontend/dist
+!src/nginx.conf
+!data
+data/*
+!data/map.json
+!data/plans.json
+!data/plan_ga.json
+!data/policy.json
+!data/results.json

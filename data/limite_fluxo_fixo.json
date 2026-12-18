@@ -1,0 +1,98 @@
+{
+ "horas": 6,
+ "sementes": 3,
+ "deteccao": {
+  "detCar": 0.876,
+  "detPed": 0.748
+ },
+ "linhas": [
+  {
+   "scenario": "livre",
+   "variante": "fixo",
+   "fluxo": 5000,
+   "piorAtendido": 0.8959598626881436,
+   "piorDesistiu": 0,
+   "piorFila": 0.0007894736842105263,
+   "piorParado": 71.1189349112426,
+   "parado": 45.2201780132345,
+   "piorCarros": 395
+  },
+  {
+   "scenario": "livre",
+   "variante": "fixo",
+   "fluxo": 9000,
+   "piorAtendido": 0.7563784808281091,
+   "piorDesistiu": 0.006011730205278593,
+   "piorFila": 0.13704621664965738,
+   "piorParado": 144.374132613724,
+   "parado": 95.4395420205612,
+   "piorCarros": 1143
+  },
+  {
+   "scenario": "livre",
+   "variante": "normal",
+   "fluxo": 5000,
+   "piorAtendido": 0.9162937615161885,
+   "piorDesistiu": 0,
+   "piorFila": 0.00026322716504343247,
+   "piorParado": 11.554746105020197,
+   "parado": 7.661042725258189,
+   "piorCarros": 317
+  },
+  {
+   "scenario": "livre",
+   "variante": "normal",
+   "fluxo": 9000,
+   "piorAtendido": 0.8991645903561484,
+   "piorDesistiu": 0,
+   "piorFila": 0.0002931261908251502,
+   "piorParado": 36.8579054604727,
+   "parado": 15.753860485731167,
+   "piorCarros": 688
+  },
+  {
+   "scenario": "pico",
+   "variante": "fixo",
+   "fluxo": 5000,
+   "piorAtendido": 0.9029126213592233,
+   "piorDesistiu": 0,
+   "piorFila": 0.0002508780732563974,
+   "piorParado": 39.05142857142857,
+   "parado": 35.058141097604484,
+   "piorCarros": 380
+  },
+  {
+   "scenario": "pico",
+   "variante": "fixo",
+   "fluxo": 9000,
+   "piorAtendido": 0.8767455115417497,
+   "piorDesistiu": 0,
+   "piorFila": 0.00968937019093759,
+   "piorParado": 76.65671217292378,
+   "parado": 45.39012126674008,
+   "piorCarros": 798
+  },
+  {
+   "scenario": "pico",
+   "variante": "normal",
+   "fluxo": 5000,
+   "piorAtendido": 0.9152032112393377,
+   "piorDesistiu": 0,
+   "piorFila": 0.00025581990278843696,
+   "piorParado": 10.223039889958734,
+   "parado": 7.311802237372084,
+   "piorCarros": 338
+  },
+  {
+   "scenario": "pico",
+   "variante": "normal",
+   "fluxo": 9000,
+   "piorAtendido": 0.9140669313669881,
+   "piorDesistiu": 0,
+   "piorFila": 0,
+   "piorParado": 15.176327028676022,
+   "parado": 11.322992293633629,
+   "piorCarros": 606
+  }
+ ]
+}

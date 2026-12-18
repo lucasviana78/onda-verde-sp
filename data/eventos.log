@@ -1,0 +1,9 @@
+normal  fixed parado 49.5s viagem 352s ônibus 0s ambulância 433s (parada 106.4s, 10 viagens) pedestre 16.4s desistiram 0
+normal  ia    parado 23.7s viagem 318s ônibus 0s ambulância 300s (parada 2.4s, 11 viagens) pedestre 5.0s desistiram 0
+normal  rl    parado 26.0s viagem 321s ônibus 0s ambulância 300s (parada 2.7s, 11 viagens) pedestre 4.7s desistiram 1
+ônibus  fixed parado 52.2s viagem 357s ônibus 634s ambulância 435s (parada 108.6s, 10 viagens) pedestre 16.4s desistiram 0
+ônibus  ia    parado 26.0s viagem 323s ônibus 574s ambulância 301s (parada 2.8s, 11 viagens) pedestre 5.2s desistiram 0
+ônibus  rl    parado 28.3s viagem 326s ônibus 584s ambulância 303s (parada 2.6s, 11 viagens) pedestre 4.6s desistiram 1
+chuva   fixed parado 76.3s viagem 452s ônibus 0s ambulância 454s (parada 64.6s, 10 viagens) pedestre 16.1s desistiram 2
+chuva   ia    parado 33.8s viagem 396s ônibus 0s ambulância 379s (parada 3.2s, 10 viagens) pedestre 4.5s desistiram 0
+chuva   rl    parado 38.1s viagem 402s ônibus 0s ambulância 381s (parada 3.2s, 10 viagens) pedestre 4.1s desistiram 0

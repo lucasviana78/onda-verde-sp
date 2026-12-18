@@ -1,0 +1,70 @@
+name: onda-verde
+
+services:
+  web:
+    build: .
+    ports:
+      - "8090:80"
+    depends_on: [backend]
+    restart: unless-stopped
+
+  backend:
+    build: ./src/backend
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DB_HOST: db
+      CAM_SECRET: ${CAM_SECRET:-onda-verde-dev}
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: onda
+      POSTGRES_USER: onda
+      POSTGRES_PASSWORD: onda
+    volumes:
+      - onda-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U onda"]
+      interval: 3s
+      retries: 20
+    restart: unless-stopped
+
+  # Painel dos treinos em Streamlit: lê data/ e mostra o que cada modelo entregou.
+  painel:
+    build: ./src/painel
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/data:ro
+    restart: unless-stopped
+
+  # Simulação enviando câmeras, decisões e placar: docker compose --profile feed up -d feed
+  feed:
+    image: node:22-alpine
+    profiles: ["feed"]
+    working_dir: /app
+    volumes:
+      - .:/app:ro
+    environment:
+      API: http://web/api
+      CAM_SECRET: ${CAM_SECRET:-onda-verde-dev}
+    command: ["node", "src/tools/feed.js"]
+    depends_on: [web]
+
+  # Mede os controladores sem interface: docker compose run --rm bench
+  bench:
+    image: node:22-alpine
+    profiles: ["bench"]
+    working_dir: /app
+    volumes:
+      - .:/app:ro
+    command: ["node", "src/bench.js", "5"]
+
+volumes:
+  onda-db:

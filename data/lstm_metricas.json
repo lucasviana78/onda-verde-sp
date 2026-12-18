@@ -1,0 +1,17 @@
+{
+ "lstm": {
+  "mae": 2.55,
+  "rmse": 3.8
+ },
+ "igual_ultimos_5min": {
+  "mae": 3.13,
+  "rmse": 4.74
+ },
+ "regressao_linear": {
+  "mae": 2.58,
+  "rmse": 3.86
+ },
+ "fluxo_medio_5min": 10.97,
+ "dias_teste": 2,
+ "dias_treino": 10
+}

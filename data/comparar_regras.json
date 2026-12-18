@@ -1,0 +1,167 @@
+{
+ "minutos": 40,
+ "sementes": [
+  501,
+  502,
+  503
+ ],
+ "variantes": {
+  "fixo": null,
+  "antes: so troca sem carro passando": {
+   "folga": null
+  },
+  "agora: um carro nao segura": {}
+ },
+ "linhas": [
+  {
+   "cena": "livre",
+   "variante": "fixo",
+   "parado": 36.26310307838148,
+   "viagem": 313.67143142244174,
+   "feitas": 259.6666666666667,
+   "desistiu": 0,
+   "parados": 4.664583333333333,
+   "ped": 15.816375542194564
+  },
+  {
+   "cena": "livre",
+   "variante": "antes: so troca sem carro passando",
+   "parado": 1.3279885769630673,
+   "viagem": 268.7393722077416,
+   "feitas": 266.3333333333333,
+   "desistiu": 0,
+   "parados": 0.15625,
+   "ped": 2.3305021666517063
+  },
+  {
+   "cena": "livre",
+   "variante": "agora: um carro nao segura",
+   "parado": 1.3279885769630673,
+   "viagem": 268.7393722077416,
+   "feitas": 266.3333333333333,
+   "desistiu": 0,
+   "parados": 0.15625,
+   "ped": 2.3305021666517063
+  },
+  {
+   "cena": "pico",
+   "variante": "fixo",
+   "parado": 38.794946213915885,
+   "viagem": 328.75652256397217,
+   "feitas": 4718.666666666667,
+   "desistiu": 0.3333333333333333,
+   "parados": 91.07708333333333,
+   "ped": 16.50078691731292
+  },
+  {
+   "cena": "pico",
+   "variante": "antes: so troca sem carro passando",
+   "parado": 21.851954464897716,
+   "viagem": 307.8399756836621,
+   "feitas": 4775,
+   "desistiu": 0,
+   "parados": 50.46041666666667,
+   "ped": 4.9033458546559405
+  },
+  {
+   "cena": "pico",
+   "variante": "agora: um carro nao segura",
+   "parado": 18.779050108450317,
+   "viagem": 304.3878886301198,
+   "feitas": 4779.666666666667,
+   "desistiu": 0,
+   "parados": 43.302083333333336,
+   "ped": 4.8664502444340565
+  },
+  {
+   "cena": "12 mil",
+   "variante": "fixo",
+   "parado": 48.331490918361816,
+   "viagem": 344.20763876344034,
+   "feitas": 5346,
+   "desistiu": 1,
+   "parados": 134.53611111111113,
+   "ped": 16.50078691731292
+  },
+  {
+   "cena": "12 mil",
+   "variante": "antes: so troca sem carro passando",
+   "parado": 33.03555047177232,
+   "viagem": 325.5098868743448,
+   "feitas": 5394.333333333333,
+   "desistiu": 0,
+   "parados": 94.34444444444443,
+   "ped": 5.018268793114778
+  },
+  {
+   "cena": "12 mil",
+   "variante": "agora: um carro nao segura",
+   "parado": 32.721648912136004,
+   "viagem": 324.8471891149034,
+   "feitas": 5402,
+   "desistiu": 0,
+   "parados": 93.00833333333333,
+   "ped": 4.870282376872708
+  },
+  {
+   "cena": "15 mil",
+   "variante": "fixo",
+   "parado": 93.87520940922873,
+   "viagem": 409.94392843356565,
+   "feitas": 6204.333333333333,
+   "desistiu": 16.333333333333332,
+   "parados": 369.96250000000003,
+   "ped": 16.50078691731292
+  },
+  {
+   "cena": "15 mil",
+   "variante": "antes: so troca sem carro passando",
+   "parado": 73.41287172853012,
+   "viagem": 382.44905307231426,
+   "feitas": 6239,
+   "desistiu": 32,
+   "parados": 334.02916666666664,
+   "ped": 5.322285096054467
+  },
+  {
+   "cena": "15 mil",
+   "variante": "agora: um carro nao segura",
+   "parado": 76.5213064814822,
+   "viagem": 385.7458589997984,
+   "feitas": 6237,
+   "desistiu": 20.666666666666668,
+   "parados": 341.75,
+   "ped": 5.177998179698299
+  },
+  {
+   "cena": "caos 18 mil",
+   "variante": "fixo",
+   "parado": 151.26436239459778,
+   "viagem": 493.74846074353354,
+   "feitas": 6423.333333333333,
+   "desistiu": 120.66666666666667,
+   "parados": 827.3611111111112,
+   "ped": 16.50078691731292
+  },
+  {
+   "cena": "caos 18 mil",
+   "variante": "antes: so troca sem carro passando",
+   "parado": 127.67194709329696,
+   "viagem": 456.4329964789085,
+   "feitas": 6176.333333333333,
+   "desistiu": 299.6666666666667,
+   "parados": 863.7750000000001,
+   "ped": 5.781542277139873
+  },
+  {
+   "cena": "caos 18 mil",
+   "variante": "agora: um carro nao segura",
+   "parado": 129.74518766302504,
+   "viagem": 457.9814577270144,
+   "feitas": 6130,
+   "desistiu": 303,
+   "parados": 892.7263888888889,
+   "ped": 5.713750856247337
+  }
+ ]
+}
